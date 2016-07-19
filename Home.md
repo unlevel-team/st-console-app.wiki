@@ -64,6 +64,8 @@ Uses the ST API.
 
 * [Polymer Project (www.polymer-project.org)](https://www.polymer-project.org)
 
+* [Bower - A package manager for the web (bower.io)](https://bower.io/)
+
 
 ## Related projects
 
