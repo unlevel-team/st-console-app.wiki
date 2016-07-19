@@ -21,10 +21,14 @@ Uses the ST API.
 
 ## How to
 
-1. Install required packages...
+1. Install bower `npm install -g bower`
+
+2. Install polymer-cli `npm install -g polymer-cli`
+
+3. Install required packages...
  `npm install` and `bower install`
 
-2. Only sometimes... update required packages 
+4. Only sometimes... update required packages 
  `npm update` and `bower update`
 
 
