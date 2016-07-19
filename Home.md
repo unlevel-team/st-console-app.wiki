@@ -62,7 +62,7 @@ Uses the ST API.
 
 ## References
 
-* ...
+* [Polymer Project (www.polymer-project.org)](https://www.polymer-project.org)
 
 
 ## Related projects
