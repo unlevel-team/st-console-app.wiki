@@ -15,6 +15,8 @@ Uses the ST API.
 > [SomeThings Engines](https://github.com/unlevel-team/ST.Engines) [(wiki)](https://github.com/unlevel-team/ST.Engines/wiki)
 >
 > [SomeThings Network](https://github.com/unlevel-team/ST.Network) [(wiki)](https://github.com/unlevel-team/ST.Network/wiki)
+> 
+> [SomeThings for Browser](https://github.com/unlevel-team/st-forbrowser) [(wiki)](https://github.com/unlevel-team/st-forbrowser/wiki)
 
 
 ## How to
