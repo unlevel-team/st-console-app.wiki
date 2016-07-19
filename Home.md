@@ -30,19 +30,15 @@ Uses the ST API.
 
 ### How to dev...
 
-1. `npm install` and `bower install` for install required packages...
+1. `npm run toES5` for transpile the ES6 code at `src/stConsoleApp` into ES5 at `/dist`
 
-2. `npm update` and `bower update` for update required packages...
+2. `npm run jsDocs` for generate code documentation into `/jsdoc_out`
 
-3. `npm run toES5` for transpile the ES6 code at `src/stConsoleApp` into ES5 at `/dist`
+3. `npm run startdev` for start server in `dev-mode`
 
-4. `npm run jsDocs` for generate code documentation into `/jsdoc_out`
+4. `npm run buildApp` for build the application (Polymer)
 
-5. `npm run startdev` for start server in `dev-mode`
-
-6. `npm run buildApp` for build the application (Polymer)
-
-7. `npm run start` for start server and bundled application.
+5. `npm run start` for start server and bundled application.
 
 
 
